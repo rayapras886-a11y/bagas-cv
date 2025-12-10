@@ -1,0 +1,1138 @@
+
+
+
+<!DOCTYPE html>
+
+    <html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer-when-downgrade">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/static/icons/favicon.ico">
+    <title>Sail to Gaza - Collective Action for Gaza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style type="text/css">@font-face {font-family:Montserrat;font-style:normal;font-weight:300;src:url(/cf-fonts/v/montserrat/5.0.16/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:300;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:300;src:url(/cf-fonts/v/montserrat/5.0.16/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:300;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:300;src:url(/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:400;src:url(/cf-fonts/v/montserrat/5.0.16/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:400;src:url(/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:400;src:url(/cf-fonts/v/montserrat/5.0.16/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:400;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:400;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:500;src:url(/cf-fonts/v/montserrat/5.0.16/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:500;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:500;src:url(/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:500;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:500;src:url(/cf-fonts/v/montserrat/5.0.16/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:600;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:600;src:url(/cf-fonts/v/montserrat/5.0.16/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:600;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:600;src:url(/cf-fonts/v/montserrat/5.0.16/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:600;src:url(/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:700;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:700;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:700;src:url(/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:700;src:url(/cf-fonts/v/montserrat/5.0.16/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:700;src:url(/cf-fonts/v/montserrat/5.0.16/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:800;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:800;src:url(/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:800;src:url(/cf-fonts/v/montserrat/5.0.16/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:800;src:url(/cf-fonts/v/montserrat/5.0.16/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:800;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:900;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic/wght/normal.woff2);unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:900;src:url(/cf-fonts/v/montserrat/5.0.16/latin-ext/wght/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:900;src:url(/cf-fonts/v/montserrat/5.0.16/cyrillic-ext/wght/normal.woff2);unicode-range:U+0460-052F,U+1C80-1C88,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:900;src:url(/cf-fonts/v/montserrat/5.0.16/vietnamese/wght/normal.woff2);unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;font-display:swap;}@font-face {font-family:Montserrat;font-style:normal;font-weight:900;src:url(/cf-fonts/v/montserrat/5.0.16/latin/wght/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Archivo Black;font-style:normal;font-weight:400;src:url(/cf-fonts/s/archivo-black/5.0.18/latin/400/normal.woff2);unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap;}@font-face {font-family:Archivo Black;font-style:normal;font-weight:400;src:url(/cf-fonts/s/archivo-black/5.0.18/latin-ext/400/normal.woff2);unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20CF,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap;}</style>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'merino': '#f6f1e7',
+                        'alabaster': '#fcfcfc',
+                        'satin': '#121416',
+                        'mid-grey': '#494950',
+                        'ink': '#1a1c1e',
+                        'salem': '#048b4f',
+                        'red': '#da2832',
+                        'thunderbird': '#da2832',
+                        'thunder': '#231F20',
+                        'pampas': '#ffffff',
+                        'alizarin-crimson': '#da2832',
+                        'tropical-rain-forest': '#048b4f',
+                        'scorpion': '#1A1C1E',
+                        'jungle-green': '#008A4E',
+                        'about-green': '#26C580'
+                    },
+                    fontFamily: {
+                        'montserrat': ['Montserrat', 'sans-serif'],
+                        'archivo': ['Archivo Black', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+        .accordion-content.active {
+            max-height: 400px;
+        }
+        .accordion-arrow {
+            transition: transform 0.3s ease;
+        }
+        .accordion-arrow.rotate {
+            transform: rotate(180deg);
+        }
+        .logo-crop-container {
+            height: 55px;
+            width: auto;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .logo-crop-img {
+            height: 45px;
+            width: auto;
+            object-fit: cover;
+            object-position: center 20%;
+            display: block;
+        }
+        
+        /* Loading skeleton animations */
+        .skeleton {
+            background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+            background-size: 200% 100%;
+            animation: loading 1.5s infinite;
+        }
+        
+        @keyframes loading {
+            0% {
+                background-position: 200% 0;
+            }
+            100% {
+                background-position: -200% 0;
+            }
+        }
+        
+        .skeleton-text {
+            height: 1rem;
+            border-radius: 4px;
+        }
+        
+        .skeleton-title {
+            height: 1.5rem;
+            border-radius: 4px;
+        }
+        
+        .skeleton-image {
+            border-radius: 8px;
+        }
+        
+        .skeleton-card {
+            border-radius: 8px;
+            padding: 1rem;
+        }
+        
+        /* White arrows on black backgrounds */
+        .bg-thunder .accordion-arrow {
+            filter: brightness(0) invert(1);
+        }
+    </style>
+
+    
+    
+    
+    <script>
+        function changeLanguage(languageCode) {
+            // Get current path without language prefix
+            let currentPath = window.location.pathname;
+            let currentSearch = window.location.search;
+            let currentHash = window.location.hash;
+            
+            // Remove existing language prefix if present
+            const languagePrefixes = ['/en/', '/ar/', '/es/'];
+            for (let prefix of languagePrefixes) {
+                if (currentPath.startsWith(prefix)) {
+                    currentPath = currentPath.substring(3);
+                    break;
+                }
+            }
+            
+            // Construct new URL
+            let newUrl;
+            if (languageCode === 'en') {
+                newUrl = '/' + currentPath.replace(/^\//, '');
+            } else {
+                newUrl = '/' + languageCode + '/' + currentPath.replace(/^\//, '');
+            }
+            
+            // Add query parameters and hash if they exist
+            newUrl += currentSearch + currentHash;
+            
+            // Navigate to new URL
+            window.location.href = newUrl;
+        }
+    </script>
+</head>
+<body class="bg-merino">
+    <!-- Navigation Bar -->
+    <nav class="bg-alabaster w-full sticky top-0 z-50 relative">
+        <div class="flex items-center justify-between px-4 sm:px-6 md:px-12 lg:px-[60px] py-4 w-full">
+            <!-- Logo -->
+            <div class="flex items-center">
+                <div class="logo-crop-container">
+                    <a href="/">
+                    <img src="/media/images/logo2.png" alt="GSF Logo" class="logo-crop-img w-auto">
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Mobile Tracker Link - Between logo and hamburger menu -->
+            <div class="lg:hidden">
+                <a href="/tracker/#help" class="font-montserrat font-black text-thunder text-sm hover:opacity-80 px-3 py-2 border border-gray-300 rounded">
+                    TRACKER
+                </a>
+            </div>
+            
+            <!-- Mobile Navigation Button - Always visible on mobile -->
+            <div class="lg:hidden">
+                <button id="mobile-menu-button" class="text-thunder p-2 flex items-center justify-center border border-gray-300 rounded">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 font-montserrat font-black text-thunder text-base">
+                <a href="about.html" class="hover:opacity-80">ABOUT</a>
+
+                <a href="trecter.html" class="hover:opacity-80">TRACKER</a> 
+
+                <a href="delagatios.html" class="hover:opacity-80">DELEGATIONS</a>
+
+                <a href="contact officials.html" class="hover:opacity-80">CONTACT OFFICIALS</a>
+
+                <a href="media.html" class="hover:opacity-80">MEDIA</a>
+            </div>
+
+            <!-- Desktop Right Side -->
+            <div class="hidden lg:flex items-center justify-end gap-4 w-[400px]">
+                <!-- Social Media + Language Switcher Section -->
+                <div class="flex flex-col items-end gap-2">
+                    <!-- Social Media Icons -->
+                    <div class="flex items-center gap-4">
+                        <a href="https://instagram.com/globalsumudflotilla" target="_blank" class="text-thunder hover:opacity-80">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@globalsumudflotilla" target="_blank" class="text-thunder hover:opacity-80">
+                            <i class="fab fa-tiktok text-xl"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@globalsumudflotilla" target="_blank" class="text-thunder hover:opacity-80">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                        <a href="https://x.com/gbsumudflotilla" target="_blank" class="text-thunder hover:opacity-80">
+                            <i class="fab fa-x-twitter text-xl"></i>
+                        </a>
+                        <a href="https://t.me/globalsumudflotilla" target="_blank" class="text-thunder hover:opacity-80">
+                            <i class="fab fa-telegram text-xl"></i>
+                        </a>
+                    </div>
+                    <!-- Language Switcher - positioned directly below social media icons -->
+                    <div class="flex items-center gap-2 font-montserrat font-black text-thunder text-sm">
+                        <span class="text-xs opacity-70">LANGUAGE:</span>
+                        <select onchange="changeLanguage(this.value)" class="bg-transparent border-none text-thunder font-black cursor-pointer focus:outline-none">
+                            <option value="en" selected>ENGLISH</option>
+                            <option value="ar" >العربية</option>
+                            <option value="es" >ESPAÑOL</option>
+                        </select>
+                    </div>
+                </div>
+                <!-- GET INVOLVED button - alongside the social media section -->
+                <a href="/get-involved/" class="bg-jungle-green text-pampas font-montserrat font-black text-sm md:text-base px-6 py-6 rounded-full hover:opacity-90 transition-opacity text-center w-[225px]">
+                    GET INVOLVED
+                </a>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-alabaster border-t border-gray-200 absolute top-full left-0 right-0 z-40 shadow-lg">
+            <div class="px-4 pt-2 pb-3 space-y-1">
+                <a href="/about/" class="block px-3 py-2 font-montserrat font-black text-thunder text-base hover:opacity-80">ABOUT</a>
+
+                <a href="/tracker/#help" class="block px-3 py-2 font-montserrat font-black text-thunder text-base hover:opacity-80">TRACKER</a>
+
+                <a href="/#map" class="block px-3 py-2 font-montserrat font-black text-thunder text-base hover:opacity-80">DELEGATIONS</a>
+
+                <a href="/contact-officials/" class="block px-3 py-2 font-montserrat font-black text-thunder text-base hover:opacity-80">CONTACT OFFICIALS</a>
+
+                <a href="/press/" class="block px-3 py-2 font-montserrat font-black text-thunder text-base hover:opacity-80">MEDIA</a>
+
+                <!-- Mobile Language Switcher -->
+                <div class="px-3 py-2">
+                    <select onchange="changeLanguage(this.value)" class="bg-transparent border border-thunder text-thunder font-montserrat font-medium text-sm px-2 py-1 rounded w-full">
+                        <option value="en" selected>ENGLISH</option>
+                        <option value="ar" >العربية</option>
+                        <option value="es" >ESPAÑOL</option>
+                    </select>
+                </div>
+                
+                <div class="flex items-center justify-between pt-4">
+                    <div class="flex items-center gap-4">
+                        <a href="https://instagram.com/globalsumudflotilla" target="_blank" class="text-thunder hover:opacity-80">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@globalsumudflotilla" target="_blank" class="text-thunder hover:opacity-80">
+                            <i class="fab fa-tiktok text-xl"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@globalsumudflotilla" target="_blank" class="text-thunder hover:opacity-80">
+                            <i class="fab fa-youtube text-xl"></i>
+                        </a>
+                        <a href="https://x.com/gbsumudflotilla" target="_blank" class="text-thunder hover:opacity-80">
+                            <i class="fab fa-x-twitter text-xl"></i>
+                        </a>
+                        <a href="https://t.me/globalsumudflotilla" target="_blank" class="text-thunder hover:opacity-80">
+                            <i class="fab fa-telegram text-xl"></i>
+                        </a>
+                    </div>
+                    <a href="/get-involved/" class="bg-tropical-rain-forest text-pampas px-4 py-3 rounded-full font-montserrat font-black text-sm hover:opacity-90 transition-opacity">
+                        GET INVOLVED
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    
+<div class="bg-merino box-border content-stretch flex flex-col items-start justify-start p-0 relative size-full">
+    <!-- Dynamic Banner -->
+    
+    <div class="bg-alizarin-crimson relative shrink-0 w-full">
+        <div class="flex flex-row items-center overflow-clip relative size-full">
+            <div class="box-border content-stretch flex flex-row items-center justify-center px-[60px] py-4 relative w-full">
+                <div class="font-montserrat font-extrabold text-merino text-base">
+                    Our fleet is at sea! Check our tracker for real-time updates.
+                </div>
+            </div>
+        </div>
+    </div>
+    
+
+    <!-- Hero Section -->
+    <section class="bg-alabaster relative shrink-0 w-full">
+        <div class="flex flex-row items-center overflow-clip relative size-full">
+            <div class="box-border content-stretch flex flex-col lg:flex-row gap-8 lg:gap-[115px] items-center justify-center lg:justify-start px-4 md:px-[103px] py-8 md:py-[135px] relative w-full">
+                <div class="box-border content-stretch flex flex-col gap-8 lg:gap-10 items-center lg:items-start justify-start p-0 relative shrink-0 text-center lg:text-left">
+                    <div class="box-border content-stretch flex flex-col gap-4 items-center lg:items-start justify-start p-0 relative shrink-0">
+                        <div class="font-montserrat font-extrabold relative shrink-0 text-alizarin-crimson text-2xl md:text-[32px] max-w-full lg:w-[601px]">
+                            WE'RE SAILING TO GAZA
+                        </div>
+                        <div class="font-archivo relative shrink-0 text-thunder text-3xl md:text-[64px] uppercase max-w-full lg:w-[676px] leading-tight">
+                            When the World Stays Silent, We Set Sail.
+                        </div>
+                    </div>
+                    <div class="font-montserrat font-extrabold relative shrink-0 text-tropical-rain-forest text-2xl md:text-[32px] max-w-full lg:w-[601px]">
+                        #SAILTOGAZA
+                    </div>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#help" class="bg-alizarin-crimson box-border content-stretch flex flex-row gap-2 items-center justify-center px-4 py-6 relative rounded-full shrink-0 w-[194px] hover:opacity-90 transition-opacity">
+                            <div class="font-montserrat font-black text-pampas text-base">
+                                JOIN US
+                            </div>
+                        </a>
+                        <a href="#faq" class="bg-transparent border-2 border-alizarin-crimson box-border content-stretch flex flex-row gap-2 items-center justify-center px-4 py-6 relative rounded-full shrink-0 w-[194px] hover:bg-alizarin-crimson hover:text-pampas transition-all">
+                            <div class="font-montserrat font-black text-alizarin-crimson hover:text-pampas text-base">
+                                LEARN MORE
+                            </div>
+                        </a>
+                    </div>
+                </div>
+                <div class="shrink-0 w-full max-w-[320px] lg:max-w-[426px] lg:w-[426px] h-[250px] md:h-[300px] lg:h-[453px] mx-auto lg:mx-0">
+                    <img src="/media/images/topright.png" 
+                         alt="Sail to Gaza" 
+                         class="w-full h-full object-contain">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Follow & Amplify Section -->
+    <section class="bg-jungle-green box-border content-stretch flex flex-col gap-8 md:gap-[40px] items-center justify-center overflow-clip px-4 md:px-20 py-8 md:py-[40px] relative shrink-0 w-full">
+        <div class="font-archivo not-italic relative shrink-0 text-pampas text-2xl md:text-[40px] text-center uppercase w-full">
+            FOLLOW & AMPLIFY THE MOVEMENT
+        </div>
+        <div class="flex flex-row gap-8 md:gap-12 items-center justify-center">
+            <a href="https://instagram.com/globalsumudflotilla" target="_blank" class="flex flex-col items-center gap-3 text-pampas hover:text-alizarin-crimson transition-colors">
+                <i class="fab fa-instagram text-3xl md:text-4xl"></i>
+                <div class="font-montserrat font-bold text-lg md:text-xl">
+                    Instagram
+                </div>
+            </a>
+            <a href="https://www.tiktok.com/@globalsumudflotilla" target="_blank" class="flex flex-col items-center gap-3 text-pampas hover:text-alizarin-crimson transition-colors">
+                <i class="fab fa-tiktok text-3xl md:text-4xl"></i>
+                <div class="font-montserrat font-bold text-lg md:text-xl">
+                TikTok
+                </div>
+            </a>
+            <a href="https://www.youtube.com/@globalsumudflotilla" target="_blank" class="flex flex-col items-center gap-3 text-pampas hover:text-alizarin-crimson transition-colors">
+                <i class="fab fa-youtube text-3xl md:text-4xl"></i>
+                <div class="font-montserrat font-bold text-lg md:text-xl">
+                YouTube
+                </div>
+            </a>
+
+
+            <a href="https://twitter.com/gbsumudflotilla" target="_blank" class="flex flex-col items-center gap-3 text-pampas hover:text-alizarin-crimson transition-colors">
+                <i class="fab fa-x-twitter text-3xl md:text-4xl"></i>
+                <div class="font-montserrat font-bold text-lg md:text-xl">
+                    X / Twitter
+                </div>
+            </a>
+
+            <a href="https://t.me/globalsumudflotilla" target="_blank" class="flex flex-col items-center gap-3 text-pampas hover:text-alizarin-crimson transition-colors">
+                <i class="fab fa-telegram text-3xl md:text-4xl"></i>
+                <div class="font-montserrat font-bold text-lg md:text-xl">
+                    Telegram
+                </div>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- Featured Action Section -->
+    <section id="about" class="bg-thunder box-border content-stretch flex flex-col gap-8 md:gap-[60px] items-start justify-center overflow-clip px-4 md:px-20 py-8 md:py-[60px] relative shrink-0 w-full">
+        <div class="font-archivo leading-normal not-italic relative shrink-0 text-pampas text-3xl md:text-[60px] text-center uppercase w-full">
+            <p class="block">WE'RE SAILING TO GAZA</p>
+        </div>
+        <div class="box-border content-stretch flex flex-col lg:flex-row gap-8 lg:gap-[60px] items-start justify-start p-0 relative shrink-0 w-full max-w-6xl mx-auto">
+            <div class="box-border content-stretch flex flex-col gap-4 items-start justify-start p-0 relative shrink-0 w-full lg:w-[550px]">
+                <div class="font-archivo not-italic relative shrink-0 text-pampas text-2xl md:text-[42px] uppercase w-full">
+                    MOVEMENT PARTICIPANTS
+                </div>
+                <div class="font-montserrat font-medium relative shrink-0 text-thunder text-base w-full">
+                    <p class="leading-relaxed">
+                        <span class="font-semibold text-pampas">Coordinators, organizers, and participants from the 
+                            </span>
+                            <span class="font-bold italic text-alizarin-crimson">Maghreb Sumud Flotilla</span><span class="font-semibold text-pampas">, the </span>
+                            <span class="font-bold italic text-alizarin-crimson">Freedom Flotilla Coalition*</span><span class="font-semibold text-pampas">, </span>
+                            <span class="font-bold italic text-alizarin-crimson">Global Movement to Gaza</span><span class="font-semibold text-pampas">, and the </span>
+                        <span class="font-bold italic text-alizarin-crimson">Sumud Nusantara</span>
+
+<span class="font-semibold text-pampas"> have united under a common goal: to break the illegal siege on Gaza by sea, open a humanitarian corridor, and end the ongoing genocide of the Palestinian people.
+
+    This Summer, dozens of boats will set sail from ports around the world, large and small, converging toward Gaza in the largest coordinated civilian flotilla in history.                             </p>
+                
+                </div>
+            </div>
+            <div class="flex-1 max-w-[400px] space-y-0">
+                <!-- Accordion Item 1: Global Movement to Gaza - START -->
+                <div class="accordion-item border-b border-pampas py-4">
+                    <div class="flex justify-between items-center cursor-pointer accordion-trigger">
+                        <button class="capitalize font-montserrat font-medium text-pampas text-lg md:text-xl text-left accordion-button flex-1 pr-4">
+                            Global Movement to Gaza
+                        </button>
+                        <img src="/media/images/down-arrow.svg" alt="Toggle" class="w-6 h-6 accordion-arrow flex-shrink-0">
+                    </div>
+                    <div class="accordion-content">
+                        <p class="text-pampas font-montserrat text-base mt-4">
+                            A grassroots movement organizing global solidarity actions to support Gaza and break the siege. Formerly known as Global March to Gaza.
+                        </p>
+                    </div>
+                </div>
+                <!-- Accordion Item 1: Global Movement to Gaza - END -->
+                
+                <!-- Accordion Item 2: Freedom Flotilla Coalition* - START -->
+                <div class="accordion-item border-b border-pampas py-4">
+                    <div class="flex justify-between items-center cursor-pointer accordion-trigger">
+                        <button class="capitalize font-montserrat font-medium text-pampas text-lg md:text-xl text-left accordion-button flex-1 pr-4">
+                            Freedom Flotilla Coalition*
+                        </button>
+                        <img src="/media/images/down-arrow.svg" alt="Toggle" class="w-6 h-6 accordion-arrow flex-shrink-0">
+                    </div>
+                    <div class="accordion-content">
+                        <p class="text-pampas font-montserrat text-base mt-4">
+                            FFC supports all efforts to break the blockade of Gaza. Where possible, they are supporting efforts with advice and expertise based on 15 years of experience on sea missions.
+                        </p>
+                    </div>
+                </div>
+                <!-- Accordion Item 2: Freedom Flotilla Coalition* - END -->
+                
+                <!-- Accordion Item 3: Maghreb Sumud Flotilla - START -->
+                <div class="accordion-item border-b border-pampas py-4">
+                    <div class="flex justify-between items-center cursor-pointer accordion-trigger">
+                        <button class="capitalize font-montserrat font-medium text-pampas text-lg md:text-xl text-left accordion-button flex-1 pr-4">
+                            Maghreb Sumud Flotilla
+                        </button>
+                        <img src="/media/images/down-arrow.svg" alt="Toggle" class="w-6 h-6 accordion-arrow flex-shrink-0">
+                    </div>
+                    <div class="accordion-content">
+                        <p class="text-pampas font-montserrat text-base mt-4">
+                            North Africa-based solidarity missions delivering aid and support to Palestinian communities. Formerly known as Sumud Convoy.
+                        </p>
+                    </div>
+                </div>
+                <!-- Accordion Item 3: Maghreb Sumud Flotilla - END -->
+                
+                <!-- Accordion Item 4: Sumud Nusantara - START -->
+                <div class="accordion-item border-b border-pampas py-4">
+                    <div class="flex justify-between items-center cursor-pointer accordion-trigger">
+                        <button class="capitalize font-montserrat font-medium text-pampas text-lg md:text-xl text-left accordion-button flex-1 pr-4">
+                            Sumud Nusantara
+                        </button>
+                        <img src="/media/images/down-arrow.svg" alt="Toggle" class="w-6 h-6 accordion-arrow flex-shrink-0">
+                    </div>
+                    <div class="accordion-content">
+                        <p class="text-pampas font-montserrat text-base mt-4">
+                            A people-led convoy from Malaysia and 8 other countries, inspired by the Palestinian spirit of sumud (resilience), that aims to break the Gaza blockade and rebuild Global South solidarity.
+                        </p>
+                    </div>
+                </div>
+                <!-- Accordion Item 4: Sumud Nusantara - END -->
+            </div>
+        </div>
+    </section>
+
+    
+
+<!-- Who We Are Section -->
+<section
+    class="bg-alabaster box-border content-stretch flex flex-col gap-8 md:gap-[60px] items-center justify-start overflow-clip pb-8 md:pb-[135px] pt-8 md:pt-[60px] px-4 md:px-20 relative shrink-0 w-full"
+>
+    <div
+        class="font-archivo not-italic relative shrink-0 text-scorpion text-3xl md:text-[56px] text-center uppercase w-full"
+    >
+        WHO WE ARE
+    </div>
+    <div
+        class="flex flex-col lg:flex-row gap-8 lg:gap-[60px] items-center justify-start w-full max-w-6xl mx-auto"
+    >
+        <div
+            class="bg-white bg-cover bg-center h-[300px] md:h-[453px] shrink-0 w-full max-w-[426px] lg:w-[426px] order-1 lg:order-1"
+            style="
+                background-image: url('/media/images/boat.png');"></div>
+        <div
+            class="flex flex-col gap-6 items-start justify-center w-full lg:w-[550px] order-2 lg:order-2"
+        >
+            <div
+                class="font-montserrat leading-relaxed text-thunder text-base text-left w-full"
+            >
+                <p class="mb-4">
+                    We are a coalition of everyday people—organizers, humanitarians, doctors, artists, clergy, lawyers, and seafarers—who believe in human dignity and the power of nonviolent action.
+                </p>
+                <p class="mb-4">
+                    In June, we launched a globally coordinated mobilization by land, sea, and air. In Summer, we return with a unified strategy: one goal and global coordination like never before.
+                </p>
+                <p class="mb-4">
+                    Our efforts build on decades of Palestinian resistance and international solidarity. Though we belong to/hold different nations, faiths, and political beliefs, we are united by a single truth: the siege and genocide must end.
+                </p>
+                <p class="mb-0">
+                    We are independent, international, and unaffiliated with any government or political party. Our allegiance is to justice, freedom, and the sanctity of human life.
+                </p>
+            </div>
+            <a
+                href="/about/"
+                class="bg-transparent border-2 border-alizarin-crimson box-border content-stretch flex flex-row gap-2 items-center justify-center px-4 py-6 relative rounded-full shrink-0 w-[194px] hover:bg-alizarin-crimson hover:text-pampas transition-all"
+            >
+                <div
+                    class="font-montserrat font-black text-alizarin-crimson hover:text-pampas text-base"
+                >
+                    LEARN MORE
+                </div>
+            </a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Ways You Can Help Section -->
+    <section id="help" class="bg-thunder box-border content-stretch flex flex-col gap-8 md:gap-[40px] items-center justify-center overflow-clip px-4 md:px-20 py-8 md:py-[40px] relative shrink-0 w-full">
+        <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-8 lg:gap-16">
+            <!-- Text Content -->
+            <div class="flex-1 lg:pr-8 w-full lg:max-w-none order-1 lg:order-1">
+                <h3 class="font-archivo text-pampas text-xl md:text-2xl uppercase mb-4">
+                    JOIN THE MOVEMENT
+                </h3>
+
+                <p class="text-pampas font-montserrat text-sm md:text-base leading-relaxed mb-6 max-w-sm lg:max-w-none">
+                    We're calling on volunteers to join our sea and land crews and be part of a historic mission.
+                </p>
+
+                <div class="flex flex-row gap-4 max-w-xs lg:max-w-sm">
+                    <a href="https://registration.gmtgaza.org/apply-crewcap/" class="bg-jungle-green text-pampas font-montserrat font-black text-sm px-4 py-3 rounded-full hover:opacity-90 transition-opacity text-center flex-1">
+                        GET INVOLVED
+                    </a>
+                    <a href="https://chuffed.org/project/138809-global-sumud-flotilla" class="bg-jungle-green text-pampas font-montserrat font-black text-sm px-4 py-3 rounded-full hover:opacity-90 transition-opacity text-center flex-1">
+                        DONATE
+                    </a>
+                </div>
+            </div>
+
+            <!-- Image -->
+            <div class="flex-shrink-0 lg:pl-8 order-2 lg:order-2">
+                <div class="w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96 rounded-full bg-cover bg-center shadow-lg" style="background-image: url('/media/images/hero-image.png')">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    
+    <!-- Delegations Section -->
+    
+
+<!-- Delegations Section -->
+<section id="map" class="bg-alabaster box-border content-stretch flex flex-col gap-8 md:gap-20 items-center justify-start overflow-clip px-4 md:px-[60px] py-8 md:py-20 relative shrink-0 w-full">
+    <div class="flex flex-col gap-6 items-center justify-center w-full max-w-6xl mx-auto text-center">
+        <div class="font-archivo text-scorpion text-2xl md:text-[40px] uppercase">
+            DELEGATIONS FROM ACROSS THE WORLD
+        </div>
+        <div class="font-montserrat text-thunder text-base leading-relaxed max-w-3xl">
+            Delegations from <span id="delegation-count">39</span> countries have already committed to sail to Gaza as part of the largest maritime mission to break Israel's illegal siege.
+        </div>
+    </div>
+    
+    <!-- Delegations Table -->
+    <div class="w-full max-w-6xl mx-auto">
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+            <div class="px-6 py-4 bg-scorpion/5 border-b border-scorpion/10">
+                <h3 class="text-lg font-archivo font-bold text-thunder">Participating Countries</h3>
+            </div>
+            <div class="p-6">
+                <div id="delegations-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3">
+                    <div class="delegation-skeleton animate-pulse bg-scorpion/10 h-8 rounded"></div>
+                    <div class="delegation-skeleton animate-pulse bg-scorpion/10 h-8 rounded"></div>
+                    <div class="delegation-skeleton animate-pulse bg-scorpion/10 h-8 rounded"></div>
+                    <div class="delegation-skeleton animate-pulse bg-scorpion/10 h-8 rounded"></div>
+                    <div class="delegation-skeleton animate-pulse bg-scorpion/10 h-8 rounded"></div>
+                    <div class="delegation-skeleton animate-pulse bg-scorpion/10 h-8 rounded"></div>
+                    <div class="delegation-skeleton animate-pulse bg-scorpion/10 h-8 rounded"></div>
+                    <div class="delegation-skeleton animate-pulse bg-scorpion/10 h-8 rounded"></div>
+                    <div class="delegation-skeleton animate-pulse bg-scorpion/10 h-8 rounded"></div>
+                    <div class="delegation-skeleton animate-pulse bg-scorpion/10 h-8 rounded"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Delegation Map Section
+    <div class="w-full max-w-6xl mx-auto -mt-8">
+        <p style="text-align: center; font-size: x-large; color: #1b5e20;">Click On The Participating Delegation To Get More Info </p><br>
+        <div class="bg-white rounded-lg shadow-lg overflow-hidden">
+            <div class="p-0">
+                <div id="delegation-map" class="w-full h-96 md:h-[500px]">
+                </div>
+            </div>
+        </div>
+    </div>
+    -->
+</section>
+
+<!-- Include Mapbox GL JS -->
+<link href="https://api.mapbox.com/mapbox-gl-js/v3.13.0/mapbox-gl.css" rel="stylesheet">
+<script src="https://api.mapbox.com/mapbox-gl-js/v3.13.0/mapbox-gl.js"></script>
+
+<!-- Custom styles for map popups -->
+<style>
+.delegation-popup-container .mapboxgl-popup-content {
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    max-width: 300px;
+}
+
+.delegation-popup-container .mapboxgl-popup-close-button {
+    color: #6b7280;
+    font-size: 16px;
+    padding: 8px;
+}
+
+.delegation-popup-container .mapboxgl-popup-close-button:hover {
+    color: #dc2626;
+}
+
+.delegation-popup h3 {
+    margin: 0 0 8px 0;
+    color: #374151;
+}
+
+.delegation-popup p {
+    margin: 0 0 12px 0;
+    line-height: 1.4;
+}
+
+.delegation-popup a {
+    text-decoration: none;
+}
+
+.delegation-popup a:hover {
+    text-decoration: underline;
+}
+</style>
+
+<script>
+// Pass Django settings to JavaScript
+window.MAPBOX_TOKEN = 'pk.eyJ1IjoiY2l2aXRhbCIsImEiOiJjbWRnaWpseXAwcDlqMm5wdTAybzhzNTZlIn0.imfOhMmrg9rUuaNXdK6gLA';
+</script>
+
+<!-- Include delegation map script -->
+<script src="/static/cms/js/delegation_map.js"></script>
+
+<script>
+// Load and display delegations
+async function loadDelegations() {
+    try {
+        const response = await fetch('/api/delegations/');
+        const delegations = await response.json();
+        
+        // Update counts
+        const delegationCount = delegations.length;
+        const delegationCountElement = document.getElementById('delegation-count');
+        if (delegationCountElement) {
+            delegationCountElement.textContent = delegationCount;
+        }
+        
+        // Clear loading skeletons
+        const grid = document.getElementById('delegations-grid');
+        grid.innerHTML = '';
+        
+        // Add delegations to grid with boat icons
+        delegations.forEach(delegation => {
+            const delegationItem = document.createElement('div');
+            delegationItem.className = 'px-3 py-2 bg-alabaster/50 rounded text-center text-sm font-montserrat text-thunder hover:bg-scorpion/10 transition-colors border border-scorpion/10 flex flex-col items-center gap-2 justify-center';
+            
+            // Create top row container for boat icon and country name
+            const topRow = document.createElement('div');
+            topRow.className = 'flex items-center gap-2 justify-center';
+            
+            // Create boat icon element
+            const boatIcon = document.createElement('img');
+            if (delegation.short_name) {
+                boatIcon.src = `/media/images/delegations/icons/${delegation.short_name}_boat_icon.png`;
+                boatIcon.alt = `${delegation.name} boat icon`;
+                boatIcon.className = 'w-7 h-7 flex-shrink-0 object-contain';
+                boatIcon.onerror = function() {
+                    // Fallback to generic boat emoji if icon fails to load
+                    this.style.display = 'none';
+                    const fallback = document.createElement('span');
+                    fallback.textContent = '🚢';
+                    fallback.className = 'text-lg flex-shrink-0';
+                    this.parentNode.insertBefore(fallback, this);
+                };
+            } else {
+                // Use generic boat emoji if no country code
+                boatIcon.textContent = '🚢';
+                boatIcon.className = 'text-lg flex-shrink-0';
+            }
+            
+            // Create country name element
+            const countryName = document.createElement('span');
+            countryName.textContent = delegation.name;
+            countryName.className = 'truncate';
+            
+            // Add elements to top row
+            topRow.appendChild(boatIcon);
+            topRow.appendChild(countryName);
+            
+            // Add top row to delegation item
+            delegationItem.appendChild(topRow);
+
+            // Create social media icons container
+            const socialContainer = document.createElement('div');
+            socialContainer.className = 'flex justify-center gap-2 flex-wrap mt-1';
+
+            // Social media platforms with FontAwesome icons
+            const socialPlatforms = [
+                { key: 'social_insta', icon: 'fab fa-instagram', color: 'text-flush-mahogany hover:text-red-600' },
+                { key: 'social_tt', icon: 'fab fa-tiktok', color: 'text-thunder hover:text-black' },
+                { key: 'social_x', icon: 'fab fa-x-twitter', color: 'text-scorpion hover:text-thunder' },
+                { key: 'social_telegram', icon: 'fab fa-telegram', color: 'text-blue-500 hover:text-blue-600' },
+                { key: 'social_linktree', icon: 'fas fa-link', color: 'text-tropical-rain-forest hover:text-sea-green' },
+                { key: 'social_website', icon: 'fas fa-globe', color: 'text-blue-600 hover:text-blue-700' },
+                { key: 'social_facebook', icon: 'fab fa-facebook', color: 'text-blue-500 hover:text-blue-600' }
+            ];
+
+            // Add social media icons if any exist - handle arrays
+            let hasValidSocialLinks = false;
+            socialPlatforms.forEach(platform => {
+                const urls = delegation[platform.key];
+                if (urls && Array.isArray(urls) && urls.length > 0) {
+                    // Process each URL in the array
+                    urls.forEach((url, index) => {
+                        if (url && url.trim() !== '') {
+                            hasValidSocialLinks = true;
+                            const iconLink = document.createElement('a');
+                            iconLink.href = url;
+                            iconLink.target = '_blank';
+                            iconLink.rel = 'noopener noreferrer';
+                            iconLink.className = `${platform.color} transition-colors text-xs`;
+                            iconLink.innerHTML = `<i class="${platform.icon}"></i>`;
+                            // Add numbering if multiple URLs for the same platform
+                            const platformName = platform.key.replace('social_', '').toUpperCase();
+                            iconLink.title = urls.length > 1 ? `${platformName} ${index + 1}` : platformName;
+                            socialContainer.appendChild(iconLink);
+                        }
+                    });
+                }
+            });
+
+            // Only append social container if there are valid social links
+            if (hasValidSocialLinks) {
+                delegationItem.appendChild(socialContainer);
+            }
+
+
+
+            
+            grid.appendChild(delegationItem);
+        });
+        
+    } catch (error) {
+        console.error('Failed to load delegations:', error);
+        // Show error state
+        const grid = document.getElementById('delegations-grid');
+        grid.innerHTML = '<div class="col-span-full text-center text-scorpion font-montserrat">Unable to load delegations list</div>';
+    }
+}
+
+// Initialize delegations with lazy loading using Intersection Observer
+// Use a global flag to prevent multiple observer creation
+if (!window.delegationsObserverInitialized) {
+    window.delegationsObserverInitialized = true;
+    
+    document.addEventListener('DOMContentLoaded', function() {
+        const delegationsSection = document.getElementById('map');
+        let hasLoaded = false;
+        
+        // Create intersection observer for lazy loading
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !hasLoaded) {
+                    hasLoaded = true;
+                    console.log('Loading delegations via intersection observer');
+                    loadDelegations();
+                    observer.unobserve(delegationsSection); // Stop observing after loading
+                }
+            });
+        }, {
+            rootMargin: '100px' // Start loading 100px before the section is visible
+        });
+        
+        // Start observing the delegations section
+        if (delegationsSection) {
+            observer.observe(delegationsSection);
+        }
+    });
+}
+</script>
+
+    <!-- News and Updates Section -->
+    
+
+    <!-- FAQ Section -->
+    <section id="faq" class="bg-alabaster box-border content-stretch flex flex-col gap-8 md:gap-20 items-center justify-start overflow-visible px-4 md:px-[60px] py-8 md:py-20 relative shrink-0 w-full">
+        <div class="box-border content-stretch flex flex-col gap-8 md:gap-10 items-center justify-start p-0 relative shrink-0 w-full">
+            <div class="box-border content-stretch flex flex-col gap-4 items-start justify-start p-0 relative shrink-0 w-full max-w-[560px]">
+                <div class="font-archivo not-italic relative shrink-0 text-alizarin-crimson text-3xl md:text-[60px] text-center uppercase w-full">
+                    FAQ
+                </div>
+            </div>
+            <div class="w-full max-w-[600px] space-y-0">
+                <div class="accordion-item border-b border-scorpion py-3">
+                    <div class="flex justify-between items-center cursor-pointer accordion-trigger">
+                        <button class="font-montserrat font-medium text-thunder text-sm md:text-base text-left accordion-button flex-1 pr-3">
+                            What is the Global Sumud Flotilla?
+                        </button>
+                        <img src="/media/images/down-arrow.svg" alt="Toggle" class="w-4 h-4 accordion-arrow flex-shrink-0">
+                    </div>
+                    <div class="accordion-content px-0 pr-4">
+                        <p class="text-thunder font-montserrat text-sm mt-3 break-words word-wrap overflow-wrap-anywhere leading-relaxed max-w-full">
+                            The Global Sumud Flotilla is a coordinated, nonviolent fleet of mostly small vessels sailing from ports across the Mediterranean to break the Israeli occupation's illegal siege on Gaza. It brings together a diverse coalition of international participants, including those involved in previous land and sea efforts like the Maghreb Sumud Flotilla, Freedom Flotilla Coalition*, and Global Movement to Gaza. Each boat represents a community and a refusal to stay silent in the face of genocide.
+                        </p>
+                    </div>
+                </div>
+                <div class="accordion-item border-b border-scorpion py-3">
+                    <div class="flex justify-between items-center cursor-pointer accordion-trigger">
+                        <button class="font-montserrat font-medium text-thunder text-sm md:text-base text-left accordion-button flex-1 pr-3">
+                            Why a maritime route? Why not send aid over land?
+                        </button>
+                        <img src="/media/images/down-arrow.svg" alt="Toggle" class="w-4 h-4 accordion-arrow flex-shrink-0">
+                    </div>
+                    <div class="accordion-content px-0 pr-4">
+                        <p class="text-thunder font-montserrat text-sm mt-3 break-words word-wrap overflow-wrap-anywhere leading-relaxed max-w-full">
+                            The Israeli occupation enforces a total siege—by land, sea, and air—deliberately cutting off Gaza from the outside world. Land routes are either fully blocked or subject to strict control by the Israeli Occupation Forces and the U.S.-backed Gaza Humanitarian Foundation (GHF). Aid is often delayed, restricted, or turned into deadly traps. By sea, we bypass these systems and confront the blockade head-on. These boats don't just carry aid; they carry a message: the siege must end.
+                        </p>
+                    </div>
+                </div>
+                <div class="accordion-item border-b border-scorpion py-3">
+                    <div class="flex justify-between items-center cursor-pointer accordion-trigger">
+                        <button class="font-montserrat font-medium text-thunder text-sm md:text-base text-left accordion-button flex-1 pr-3">
+                            Is this risky? Will the boats be attacked?
+                        </button>
+                        <img src="/media/images/down-arrow.svg" alt="Toggle" class="w-4 h-4 accordion-arrow flex-shrink-0">
+                    </div>
+                    <div class="accordion-content px-0 pr-4">
+                        <p class="text-thunder font-montserrat text-sm mt-3 break-words word-wrap overflow-wrap-anywhere leading-relaxed max-w-full">
+                            There are risks. But the greater danger lies in allowing Israel and its allies to carry out genocide with impunity. Israel has a documented history of using force against humanitarian flotillas. However, international attention shifts the calculus. With global coordination, legal preparation, and trained crews, we aim to raise the political cost of any aggression. Participants will undergo vetting, nonviolence training, and safety preparation. The risks we face are small compared to what Palestinians endure every day—starvation, displacement, and bombardment.
+                        </p>
+                    </div>
+                </div>
+                <div class="accordion-item border-b border-scorpion py-3">
+                    <div class="flex justify-between items-center cursor-pointer accordion-trigger">
+                        <button class="font-montserrat font-medium text-thunder text-sm md:text-base text-left accordion-button flex-1 pr-3">
+                            What kinds of boats are being used?
+                        </button>
+                        <img src="/media/images/down-arrow.svg" alt="Toggle" class="w-4 h-4 accordion-arrow flex-shrink-0">
+                    </div>
+                    <div class="accordion-content px-0 pr-4">
+                        <p class="text-thunder font-montserrat text-sm mt-3 break-words word-wrap overflow-wrap-anywhere leading-relaxed max-w-full">
+                            Mostly small to mid-size vessels—like the Madleen—that are legally viable, agile, and harder to obstruct. Each boat is overseen by a regional delegation with legal, nautical, and logistical support from the flotilla coalition.
+                        </p>
+                    </div>
+                </div>
+                <div class="accordion-item border-b border-scorpion py-3">
+                    <div class="flex justify-between items-center cursor-pointer accordion-trigger">
+                        <button class="font-montserrat font-medium text-thunder text-sm md:text-base text-left accordion-button flex-1 pr-3">
+                            Can I join? What roles are needed?
+                        </button>
+                        <img src="/media/images/down-arrow.svg" alt="Toggle" class="w-4 h-4 accordion-arrow flex-shrink-0">
+                    </div>
+                    <div class="accordion-content px-0 pr-4">
+                        <p class="text-thunder font-montserrat text-sm mt-3 break-words word-wrap overflow-wrap-anywhere leading-relaxed max-w-full">
+                            Yes. You can apply as a participant in a boat delegation, apply as crew if you have maritime experience, donate to support boats and aid, join ground teams to organize actions and amplify the mission, or coordinate a solidarity action in your city or port. Every hand counts, whether you're at sea or on shore.
+                        </p>
+                    </div>
+                </div>
+                <div class="accordion-item border-b border-scorpion py-3">
+                    <div class="flex justify-between items-center cursor-pointer accordion-trigger">
+                        <button class="font-montserrat font-medium text-thunder text-sm md:text-base text-left accordion-button flex-1 pr-3">
+                            Is this legal? Will the boats be stopped by governments?
+                        </button>
+                        <img src="/media/images/down-arrow.svg" alt="Toggle" class="w-4 h-4 accordion-arrow flex-shrink-0">
+                    </div>
+                    <div class="accordion-content px-0 pr-4">
+                        <p class="text-thunder font-montserrat text-sm mt-3 break-words word-wrap overflow-wrap-anywhere leading-relaxed max-w-full">
+                            Yes, this action is legal under international law. The Israeli occupation's blockade of Gaza constitutes collective punishment, a violation of the Geneva Conventions. Civilian vessels carrying humanitarian aid or engaging in peaceful protest in international waters are protected under maritime law.
+                        </p>
+                    </div>
+                </div>
+                <div class="accordion-item border-b border-scorpion py-3">
+                    <div class="flex justify-between items-center cursor-pointer accordion-trigger">
+                        <button class="font-montserrat font-medium text-thunder text-sm md:text-base text-left accordion-button flex-1 pr-3">
+                            Why not just use a few large boats?
+                        </button>
+                        <img src="/media/images/down-arrow.svg" alt="Toggle" class="w-4 h-4 accordion-arrow flex-shrink-0">
+                    </div>
+                    <div class="accordion-content px-0 pr-4">
+                        <p class="text-thunder font-montserrat text-sm mt-3 break-words word-wrap overflow-wrap-anywhere leading-relaxed max-w-full">
+                            Large ships are expensive, more vulnerable to bureaucratic pressure, and slow to deploy. Our decentralized model—with hundreds of small boats—builds resilience, distributes responsibility, and amplifies grassroots leadership. If a large vessel becomes available and aligns with our mission, it may join. But our strength is in scale, speed, and strategy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+</div>
+
+    
+    <!-- Footer -->
+    <footer class="bg-thunder w-full">
+        <div class="px-4 md:px-20 py-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                    <!-- Left side: Links -->
+                    <div class="flex flex-col sm:flex-row items-center gap-6">
+                        <a href="/get-involved/" class="font-montserrat font-semibold text-pampas hover:opacity-80 transition-opacity">
+                            GET INVOLVED
+                        </a>
+                        <a href="/about/" class="font-montserrat font-semibold text-pampas hover:opacity-80 transition-opacity">
+                            ABOUT
+                        </a>
+                        <a href="/cdn-cgi/l/email-protection#dcbbb0b3bebdb0afa9b1a9b8bab0b3a8b5b0b0bd9cacaeb3a8b3b2f2b1b9" class="font-montserrat font-semibold text-pampas hover:opacity-80 transition-opacity">
+                            PRESS CONTACT
+                        </a>
+                        <a href="/#help" class="font-montserrat font-semibold text-pampas hover:opacity-80 transition-opacity">
+                            HOW TO HELP
+                        </a>
+
+                        
+                    
+                    </div>
+                    
+                    <!-- Right side: Copyright -->
+                    <div class="font-montserrat text-pampas text-sm text-center md:text-right">
+                        © 2025 Global Sumud Flotilla. All rights reserved.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Include basic functionality script -->
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+        // Mobile menu toggle
+        function initMobileMenu() {
+            const menuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            
+            if (menuButton && mobileMenu) {
+                menuButton.addEventListener('click', function() {
+                    mobileMenu.classList.toggle('hidden');
+                });
+                
+                // Close menu when clicking on a link
+                mobileMenu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', function() {
+                        mobileMenu.classList.add('hidden');
+                    });
+                });
+            }
+        }
+
+        // Accordion functionality
+        function initAccordions() {
+            document.querySelectorAll('.accordion-trigger').forEach(trigger => {
+                trigger.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    const arrow = this.querySelector('.accordion-arrow');
+                    
+                    // Only proceed if both content and arrow exist
+                    if (!content || !arrow) return;
+                    
+                    // Close all other accordions
+                    document.querySelectorAll('.accordion-content').forEach(otherContent => {
+                        if (otherContent !== content && otherContent.classList) {
+                            otherContent.classList.remove('active');
+                        }
+                    });
+                    
+                    document.querySelectorAll('.accordion-arrow').forEach(otherArrow => {
+                        if (otherArrow !== arrow && otherArrow.classList) {
+                            otherArrow.classList.remove('rotate');
+                        }
+                    });
+                    
+                    // Toggle current accordion
+                    if (content.classList && arrow.classList) {
+                        content.classList.toggle('active');
+                        arrow.classList.toggle('rotate');
+                    }
+                });
+            });
+        }
+
+        // Smooth scrolling for navigation links
+        function initSmoothScrolling() {
+            document.addEventListener('click', function(e) {
+                if (e.target.matches('a[href^="#"]')) {
+                    e.preventDefault();
+                    const target = document.querySelector(e.target.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        }
+
+        // Loading skeleton management
+        function showLoadingSkeletons() {
+            const loadingContainer = document.getElementById('news-loading');
+            const newsContainer = document.getElementById('news-container');
+            
+            if (loadingContainer && newsContainer) {
+                loadingContainer.classList.remove('hidden');
+                newsContainer.classList.add('hidden');
+            }
+        }
+
+        function hideLoadingSkeletons() {
+            const loadingContainer = document.getElementById('news-loading');
+            const newsContainer = document.getElementById('news-container');
+            
+            if (loadingContainer && newsContainer) {
+                loadingContainer.classList.add('hidden');
+                newsContainer.classList.remove('hidden');
+            }
+        }
+
+        // Simulate dynamic content loading
+        function simulateContentLoading() {
+            // Show loading skeletons
+            showLoadingSkeletons();
+            
+            // Simulate API call delay (2 seconds)
+            setTimeout(() => {
+                hideLoadingSkeletons();
+            }, 2000);
+        }
+
+        // Image loading with skeleton fallback
+        function handleImageLoading() {
+            const images = document.querySelectorAll('img[data-src]');
+            
+            images.forEach(img => {
+                // Create skeleton placeholder
+                const skeleton = document.createElement('div');
+                skeleton.className = 'skeleton skeleton-image w-full h-full absolute inset-0';
+                
+                // Add skeleton to image container
+                const container = img.parentElement;
+                if (container) {
+                    container.style.position = 'relative';
+                    container.appendChild(skeleton);
+                }
+                
+                // Load actual image
+                const actualImg = new Image();
+                actualImg.onload = function() {
+                    img.src = this.src;
+                    skeleton.remove();
+                };
+                actualImg.src = img.dataset.src;
+            });
+        }
+
+        // Language switching function
+        function changeLanguage(languageCode) {
+            // Get current path without language prefix
+            let currentPath = window.location.pathname;
+            
+            // Remove existing language prefixes
+            const languagePrefixes = ['/ar/', '/es/', '/en/'];
+            for (let prefix of languagePrefixes) {
+                if (currentPath.startsWith(prefix)) {
+                    currentPath = currentPath.substring(prefix.length - 1); // Keep the leading slash
+                    break;
+                }
+            }
+            
+            // If we're on the root path and it doesn't start with slash, add it
+            if (currentPath === '') currentPath = '/';
+            
+            // Construct new URL with language prefix
+            let newUrl;
+            if (languageCode === 'en') {
+                // For English, don't use prefix (since prefix_default_language=False)
+                newUrl = currentPath;
+            } else {
+                // For other languages, add the prefix
+                newUrl = `/${languageCode}${currentPath}`;
+            }
+            
+            // Navigate to the new URL
+            window.location.href = newUrl;
+        }
+
+        // Initialize everything when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize functionality
+            initAccordions();
+            initSmoothScrolling();
+            
+            // Handle image loading with skeletons
+            handleImageLoading();
+            
+            // Demo: Show loading skeletons on page refresh (remove in production)
+            if (document.getElementById('news-container')) {
+                simulateContentLoading();
+            }
+        });
+
+        // Initialize mobile menu immediately (no need to wait for DOMContentLoaded)
+        // This ensures it works even if other scripts have DOMContentLoaded conflicts
+        (function() {
+            // Wait a tiny bit for DOM to be ready, then initialize
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', initMobileMenu);
+            } else {
+                // DOM is already ready
+                initMobileMenu();
+            }
+        })();
+    </script>
+    
+    
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015" integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ==" data-cf-beacon='{"version":"2024.11.0","token":"442d7e45577b41098d41298632ecf019","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
